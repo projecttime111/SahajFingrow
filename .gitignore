@@ -1,0 +1,28 @@
+# dependencies and build output
+node_modules
+.next
+out
+*.tsbuildinfo
+next-env.d.ts
+
+# secrets: never commit real env files (.env.example is the template)
+.env
+.env.local
+.env*.local
+*.pem
+
+# hosting
+.vercel
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Claude Code local tooling (not part of the website)
+.claude/
