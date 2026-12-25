@@ -1,6 +1,6 @@
 import type { Config } from "tailwindcss";
 
-// Brand tokens match the logo sheet: FinGrow Green, Sahaj Marigold, Ink, Lens Blue.
+// Brand tokens match the logo sheet: GrowAI Green, Sahaj Marigold, Ink, Lens Blue.
 const config: Config = {
   content: ["./app/**/*.{ts,tsx}", "./components/**/*.{ts,tsx}"],
   theme: {

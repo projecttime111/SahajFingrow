@@ -1,6 +1,6 @@
-# sahajfingrow.com
+# sahajgrowai.online
 
-Website for **Sahaj FinGrow** (AI consultancy & solutions) and its product **Sahaj Lens** (AI for Tally and ERP).
+Website for **Sahaj GrowAI** (AI consultancy & solutions) and its product **Sahaj Lens** (AI for Tally and ERP).
 
 - **Next.js 15** (App Router) + **Tailwind CSS** + **GSAP ScrollTrigger** for the scroll animations
 - **English / हिंदी** toggle on every page (remembered per visitor)
@@ -31,7 +31,7 @@ Without the Google settings the site still works: leads are printed in the termi
 
 ## 2. Connect Google Sheets, Gmail and Calendar (free, about 10 minutes)
 
-1. Go to [sheets.new](https://sheets.new) and create a sheet named **Sahaj FinGrow Leads**.
+1. Go to [sheets.new](https://sheets.new) and create a sheet named **Sahaj GrowAI Leads**.
 2. In the sheet: **Extensions → Apps Script**. Delete the sample code, paste everything from `apps-script/Code.gs`, and save.
 3. **Project Settings** (gear icon):
    - Set **Time zone** to *(GMT+05:30) India Standard Time*.
@@ -70,7 +70,7 @@ Open `/admin`, sign in, and you'll see every lead from the chatbot and forms. St
 Every lead makes your Google account send an email (and, for bookings, a calendar invite) to the address the visitor typed. Turnstile stops bots from using that to send mail in your name. It is invisible for almost every visitor; a checkbox appears only when Cloudflare is unsure.
 
 1. Sign up at [dash.cloudflare.com](https://dash.cloudflare.com) (free, no domain needed) → **Turnstile** → **Add widget**.
-2. Widget name: *Sahaj FinGrow*. Hostnames: your domain (e.g. `sahajfingrow.com`), your `*.vercel.app` address, and `localhost`. Widget mode: **Managed**.
+2. Widget name: *Sahaj GrowAI*. Hostnames: your domain (`sahajgrowai.online`), your `*.vercel.app` address, and `localhost`. Widget mode: **Managed**.
 3. Copy the two keys into `.env.local` (and later Vercel):
    ```
    NEXT_PUBLIC_TURNSTILE_SITE_KEY=<site key>
@@ -91,9 +91,9 @@ Whether or not Turnstile is on, the server also refuses booking times the chatbo
 
 ## 6. Domain
 
-You haven't bought the domain yet. Check **sahajfingrow.com**, and ideally also **sahajfingrow.in**, at any registrar (GoDaddy, Namecheap, Hostinger, BigRock). Then in Vercel: **Project → Settings → Domains → Add** and follow the DNS instructions it shows. Set `NEXT_PUBLIC_SITE_URL` to the final address.
+The site's address is **sahajgrowai.online**. Once it is registered, open Vercel: **Project → Settings → Domains → Add**, add `sahajgrowai.online` and `www.sahajgrowai.online`, and copy the DNS records it shows into your registrar. Set `NEXT_PUBLIC_SITE_URL` to `https://sahajgrowai.online` and redeploy.
 
-Email on your domain (for example hello@sahajfingrow.com) can come later through Google Workspace or Zoho Mail. When you switch, update `SITE.email` in `lib/site.ts` and `NOTIFY_EMAIL` in Apps Script.
+Email on your domain (for example hello@sahajgrowai.online) can come later through Google Workspace or Zoho Mail. When you switch, update `SITE.email` in `lib/site.ts` and `NOTIFY_EMAIL` in Apps Script.
 
 ## Editing content
 

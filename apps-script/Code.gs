@@ -1,5 +1,5 @@
 /**
- * Sahaj FinGrow lead backend (Google Apps Script).
+ * Sahaj GrowAI lead backend (Google Apps Script).
  *
  * What it does
  *   - Saves every lead from the website (chatbot + forms) as a row in the "Leads" sheet
@@ -38,7 +38,7 @@ function setup() {
 }
 
 function doGet() {
-  return json_({ ok: true, service: 'sahaj-fingrow-leads' });
+  return json_({ ok: true, service: 'sahaj-growai-leads' });
 }
 
 function doPost(e) {
@@ -81,7 +81,7 @@ function addLead_(l) {
       } else {
         const opts = {
           description: [
-            'Booked from sahajfingrow.com (' + (l.source || 'website') + ')',
+            'Booked from sahajgrowai.online (' + (l.source || 'website') + ')',
             'Name: ' + (l.name || ''),
             'Company: ' + (l.company || '-'),
             'Phone/WhatsApp: ' + (l.phone || ''),
@@ -91,7 +91,7 @@ function addLead_(l) {
           ].filter(String).join('\n'),
         };
         if (l.email) { opts.guests = l.email; opts.sendInvites = true; }
-        const ev = cal.createEvent('Sahaj FinGrow call: ' + (l.name || 'New lead') + (l.company ? ' (' + l.company + ')' : ''), start, end, opts);
+        const ev = cal.createEvent('Sahaj GrowAI call: ' + (l.name || 'New lead') + (l.company ? ' (' + l.company + ')' : ''), start, end, opts);
         ev.addPopupReminder(15);
         eventId = ev.getId();
       }
@@ -214,7 +214,7 @@ function notifyOwner_(r) {
     '<table cellpadding="6" style="border-collapse:collapse">' +
     rows.map(function (x) { return '<tr><td style="color:#44545F"><b>' + x[0] + '</b></td><td>' + esc_(x[1]) + '</td></tr>'; }).join('') +
     '</table><p><a href="' + wa + '">Reply on WhatsApp</a></p></div>';
-  const opts = { to: to, subject: 'New lead: ' + r.name + ' (' + r.interest + ')' + (r.meetingLabel ? ' · call ' + r.meetingLabel : ''), htmlBody: html, name: 'Sahaj FinGrow website' };
+  const opts = { to: to, subject: 'New lead: ' + r.name + ' (' + r.interest + ')' + (r.meetingLabel ? ' · call ' + r.meetingLabel : ''), htmlBody: html, name: 'Sahaj GrowAI website' };
   if (r.email) opts.replyTo = r.email;
   MailApp.sendEmail(opts);
 }
@@ -223,7 +223,7 @@ function autoReply_(r) {
   if (!r.email) return;
   if (PropertiesService.getScriptProperties().getProperty('AUTO_REPLY') === 'false') return;
   const hi = r.lang === 'hi';
-  const subject = hi ? 'Sahaj FinGrow से संपर्क करने के लिए धन्यवाद' : 'Thanks for contacting Sahaj FinGrow';
+  const subject = hi ? 'Sahaj GrowAI से संपर्क करने के लिए धन्यवाद' : 'Thanks for contacting Sahaj GrowAI';
   const call = r.meetingStart
     ? (hi ? 'आपकी कॉल ' + r.meetingLabel + ' को तय है। कैलेंडर इनवाइट अलग से आएगा।' : 'Your call is booked for ' + r.meetingLabel + '. A calendar invite is on its way.')
     : (hi ? 'हमारी टीम एक कामकाजी दिन में आपसे संपर्क करेगी।' : 'Our team will get in touch within one working day.');
@@ -232,8 +232,8 @@ function autoReply_(r) {
     '<p>' + (hi ? 'नमस्ते ' : 'Hi ') + esc_(r.name) + ',</p>' +
     '<p>' + (hi ? 'आपका संदेश हमें मिल गया है। ' : 'We have received your details. ') + esc_(call) + '</p>' +
     '<p>' + (hi ? 'जल्दी बात करनी हो तो WhatsApp करें: ' : 'Need us sooner? WhatsApp us: ') + '<a href="https://wa.me/919922236488">+91 99222 36488</a></p>' +
-    '<p>Sahaj FinGrow<br>Wakad, Pune</p></div>';
-  MailApp.sendEmail({ to: r.email, subject: subject, htmlBody: html, name: 'Sahaj FinGrow' });
+    '<p>Sahaj GrowAI<br>Wakad, Pune</p></div>';
+  MailApp.sendEmail({ to: r.email, subject: subject, htmlBody: html, name: 'Sahaj GrowAI' });
 }
 
 /* ---------------- Helpers ---------------- */

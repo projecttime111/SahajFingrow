@@ -29,7 +29,7 @@ export function Nav({ base = "" }: { base?: "" | "/" }) {
   return (
     <header className={`nav${scrolled ? " scrolled" : ""}`}>
       <div className="wrap nav-in">
-        <Link href="/" className="brand" aria-label="Sahaj FinGrow home">
+        <Link href="/" className="brand" aria-label="Sahaj GrowAI home">
           <Mark />
           <Wordmark />
         </Link>

@@ -1,6 +1,6 @@
 type MarkProps = { className?: string; dark?: boolean; title?: string; leafStroke?: string };
 
-/** Sahaj FinGrow mark: three rising bars with a marigold leaf. */
+/** Sahaj GrowAI mark: three rising bars with a marigold leaf. */
 export function Mark({ className, dark, title, leafStroke }: MarkProps) {
   const bar = dark ? "#3FC79A" : "#0F7B5F";
   return (
@@ -37,7 +37,7 @@ export function LensMark({ className, title, simple }: { className?: string; tit
 export function Wordmark() {
   return (
     <span className="wm">
-      Sahaj <b>FinGrow</b>
+      Sahaj <b>GrowAI</b>
     </span>
   );
 }
