@@ -62,7 +62,7 @@ export const S = {
   lp_w4: { en: "Founder-led support on WhatsApp", hi: "WhatsApp पर फ़ाउंडर का सीधा सपोर्ट" }, lp_w4d: { en: "Beta users get hands-on onboarding and a direct line to the team.", hi: "बीटा यूज़र्स को व्यक्तिगत ऑनबोर्डिंग और टीम से सीधा संपर्क मिलता है।" },
   lp_cta_h: { en: "Join the Sahaj Lens beta", hi: "Sahaj Lens बीटा से जुड़ें" },
   lp_cta_p: { en: "Beta places are limited so we can onboard each business properly. Tell us about yours.", hi: "बीटा में सीमित जगहें हैं ताकि हम हर बिज़नेस को ठीक से जोड़ सकें। अपने बिज़नेस के बारे में बताइए।" },
-  lp_back: { en: "Back to Sahaj FinGrow", hi: "Sahaj FinGrow पर वापस" },
+  lp_back: { en: "Back to Sahaj GrowAI", hi: "Sahaj GrowAI पर वापस" },
 } satisfies Record<string, L>;
 
 export function fmt(s: string, vars: Record<string, string | undefined>) {

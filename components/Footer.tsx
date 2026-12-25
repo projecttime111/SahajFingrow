@@ -44,7 +44,7 @@ export function Footer() {
           </div>
         </div>
         <div className="foot-bottom">
-          <span>© {new Date().getFullYear()} Sahaj FinGrow</span>
+          <span>© {new Date().getFullYear()} Sahaj GrowAI</span>
           <span>Wakad, Pune · India</span>
         </div>
       </div>

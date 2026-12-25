@@ -22,16 +22,16 @@ import "./globals.css";
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
   title: {
-    default: "Sahaj FinGrow | AI consultancy & solutions for Indian businesses",
-    template: "%s | Sahaj FinGrow",
+    default: "Sahaj GrowAI | AI consultancy & solutions for Indian businesses",
+    template: "%s | Sahaj GrowAI",
   },
   description:
-    "Sahaj FinGrow helps Indian businesses use AI where it pays: consultancy, custom AI solutions, and Sahaj Lens, the AI layer for Tally and your ERP.",
-  keywords: ["AI consultancy Pune", "AI solutions India", "Tally automation", "Tally AI", "bank reconciliation AI", "ERP analytics", "Sahaj Lens", "Sahaj FinGrow"],
+    "Sahaj GrowAI helps Indian businesses use AI where it pays: consultancy, custom AI solutions, and Sahaj Lens, the AI layer for Tally and your ERP.",
+  keywords: ["AI consultancy Pune", "AI solutions India", "Tally automation", "Tally AI", "bank reconciliation AI", "ERP analytics", "Sahaj Lens", "Sahaj GrowAI"],
   openGraph: {
     type: "website",
-    siteName: "Sahaj FinGrow",
-    title: "Sahaj FinGrow | Growth, made easy",
+    siteName: "Sahaj GrowAI",
+    title: "Sahaj GrowAI | Growth, made easy",
     description: "AI consultancy and solutions for Indian businesses, and Sahaj Lens for Tally and ERP.",
     url: SITE.url,
     locale: "en_IN",
@@ -49,7 +49,7 @@ export const viewport: Viewport = {
 const orgJsonLd = {
   "@context": "https://schema.org",
   "@type": "ProfessionalService",
-  name: "Sahaj FinGrow",
+  name: "Sahaj GrowAI",
   url: SITE.url,
   email: SITE.email,
   telephone: SITE.phoneRaw,
